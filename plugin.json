@@ -1,0 +1,40 @@
+{
+  "name": "academic-document-swarm",
+  "version": "1.0.0",
+  "description": "A multi-agent workflow for evidence-driven academic documents, proposals, theses, and revision reviews.",
+  "author": {
+    "name": "Academic Document Swarm Contributors"
+  },
+  "homepage": "https://github.com/Gerrymander357/academic-document-swarm",
+  "repository": "https://github.com/Gerrymander357/academic-document-swarm",
+  "license": "MIT",
+  "keywords": [
+    "academic-writing",
+    "multi-agent",
+    "literature-review",
+    "citation-check",
+    "docx",
+    "pdf",
+    "peer-review",
+    "workflow"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Academic Document Swarm",
+    "shortDescription": "Evidence-driven multi-agent workflow for academic documents",
+    "longDescription": "Use a fixed team of specialized agents to read sources, draft, fact-check, review logic, edit academic prose, and audit Word/PDF output.",
+    "developerName": "Academic Document Swarm Contributors",
+    "category": "Writing",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Audit and revise my thesis proposal with a multi-agent workflow.",
+      "Build a literature review from verified primary sources.",
+      "Review this document for correctness, completeness, and formatting."
+    ],
+    "brandColor": "#1F4E79",
+    "screenshots": []
+  }
+}

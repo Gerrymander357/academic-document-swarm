@@ -1,0 +1,20 @@
+{
+  "skill_name": "academic-document-swarm",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "请审核我的中文开题报告：检查第二部分的技术分类逻辑、图表与正文是否对应、参考文献是否正确，并在不确定处向我提问。",
+      "expected_output": "Fixed-role reading and review reports, a shared-board trace, source-level fact checks, explicit user questions for unresolved decisions, and a revised candidate with a review log."
+    },
+    {
+      "id": 2,
+      "prompt": "Word 里有批注，请按批注修改全文，并确保只改批注锚点是不够的：同步检查相邻段落、表格引出句、参考文献和交叉引用。",
+      "expected_output": "Comments extracted with anchors, writer produces a full-context candidate, reviewer rechecks every comment, and generated DOCX/PDF are checked for consistency."
+    },
+    {
+      "id": 3,
+      "prompt": "请建立一支固定 agent 团队，分工精读装置、伪触觉和算法三类论文，给出证据矩阵，并让 reviewer 对结论提出挑战。",
+      "expected_output": "Three domain readers with full-text/abstract labels, a cross-role message board, fact-checker adjudication, reviewer challenges, and unresolved questions sent to the user."
+    }
+  ]
+}
