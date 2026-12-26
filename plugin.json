@@ -1,7 +1,7 @@
 {
   "name": "academic-document-swarm",
   "version": "1.0.0",
-  "description": "A multi-agent workflow for evidence-driven academic documents, proposals, theses, and revision reviews.",
+  "description": "Turn isolated AI writers into a source-grounded academic team that reads, challenges, reviews, and ships.",
   "author": {
     "name": "Academic Document Swarm Contributors"
   },
@@ -21,8 +21,8 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Academic Document Swarm",
-    "shortDescription": "Evidence-driven multi-agent workflow for academic documents",
-    "longDescription": "Use a fixed team of specialized agents to read sources, draft, fact-check, review logic, edit academic prose, and audit Word/PDF output.",
+    "shortDescription": "A real academic agent team: reads, challenges, reviews, and ships",
+    "longDescription": "Turn isolated AI writers into a source-grounded team. Fixed specialists read primary papers, draft, challenge logic, verify page-level evidence, edit academic prose, and audit DOCX/PDF output through a traceable review loop.",
     "developerName": "Academic Document Swarm Contributors",
     "category": "Writing",
     "capabilities": [
